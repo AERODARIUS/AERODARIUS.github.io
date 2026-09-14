@@ -926,7 +926,7 @@ select {
 
 @media print {
   @page {
-    margin: 0.5in;
+    margin: 0.45in 0.5in;
     size: letter;
   }
 
@@ -945,10 +945,21 @@ select {
   }
 
   body {
+    width: auto;
+    margin: 0 !important;
     background: #ffffff !important;
     color: #000000 !important;
-    font-size: 11pt;
-    line-height: 1.45;
+    font-size: 9.25pt;
+    line-height: 1.35;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    print-color-adjust: exact;
+    transition: none !important;
+    -webkit-print-color-adjust: exact;
   }
 
   .page-header,
@@ -968,21 +979,26 @@ select {
     display: none !important;
   }
 
+  .resume-page {
+    width: auto;
+    min-height: 0;
+    background: #ffffff !important;
+  }
+
   .resume-layout {
-    display: flex;
-    gap: 0.35in;
-    width: 100%;
+    display: block;
+    width: auto;
+    max-width: none;
     margin: 0;
   }
 
   .resume-sidebar {
-    width: 32%;
-    flex-shrink: 0;
+    width: auto;
   }
 
   .resume-main {
-    width: 68%;
-    gap: 0.2in;
+    display: block;
+    width: auto;
   }
 
   .content-grid {
@@ -991,19 +1007,13 @@ select {
 
   .content-section {
     display: block;
-    break-inside: avoid;
-    page-break-inside: avoid;
-    margin-bottom: 0.2in;
+    break-inside: auto;
+    page-break-inside: auto;
+    margin: 0 0 0.16in;
   }
 
   .content-section + .content-section {
-    margin-top: 0.22in;
-  }
-
-  #education {
-    clear: both;
-    break-before: auto;
-    page-break-before: auto;
+    margin-top: 0.16in;
   }
 
   .profile-panel,
@@ -1017,34 +1027,57 @@ select {
     padding: 0 !important;
   }
 
+  .profile-panel {
+    padding-bottom: 0.14in !important;
+    border-bottom: 2px solid var(--color-accent-strong) !important;
+  }
+
   .profile-panel__eyebrow,
   .section-kicker {
     display: none;
   }
 
   .profile-panel__photo {
-    width: 1.15in;
-    height: 1.15in;
+    width: 0.82in;
+    height: 0.82in;
     border: 0;
     border-radius: 50%;
-    margin-bottom: 0.12in;
+    margin: 0;
+  }
+
+  .profile-panel__identity {
+    display: grid;
+    grid-template-columns: 0.82in minmax(0, 1fr);
+    gap: 0.18in;
+    align-items: start;
+  }
+
+  .profile-panel__identity > div {
+    display: flex;
+    flex-direction: column;
   }
 
   .profile-panel h1 {
-    font-size: 24pt;
-    line-height: 1.1;
+    order: -2;
+    margin: 0;
+    font-size: 22pt;
+    line-height: 1;
   }
 
   .profile-panel__role {
+    order: -1;
+    margin: 0.03in 0 0.06in;
     color: var(--color-accent-strong);
-    font-size: 11pt;
+    font-size: 10pt;
     font-weight: 700;
   }
 
   .profile-panel__summary {
+    max-width: none;
+    margin: 0;
     color: #333333;
-    font-size: 10pt;
-    line-height: 1.45;
+    font-size: 9pt;
+    line-height: 1.35;
   }
 
   .contact-section .section-heading {
@@ -1052,17 +1085,20 @@ select {
   }
 
   .contact-list {
-    display: block !important;
-    margin: 0.2in 0 !important;
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.05in 0.18in;
+    margin: 0.12in 0 0.16in !important;
   }
 
   .contact-list li {
     display: flex;
-    gap: 0.08in;
+    min-width: 0;
+    gap: 0.05in;
     padding: 0 !important;
     border: 0 !important;
     background: transparent !important;
-    margin-bottom: 0.07in;
+    margin: 0;
   }
 
   .contact-list__icon {
@@ -1079,20 +1115,24 @@ select {
   .contact-list a,
   .contact-list span:last-child {
     color: #000000;
-    font-size: 9.5pt;
+    font-size: 8.25pt;
     font-weight: 400;
+    overflow-wrap: anywhere;
   }
 
   .hero-band {
-    margin-bottom: 0.2in;
+    margin: 0.12in 0 0;
   }
 
   .hero-band h2 {
-    font-size: 15pt;
-    line-height: 1.25;
+    max-width: none;
+    font-size: 12.5pt;
+    line-height: 1.2;
   }
 
   .section-heading {
+    break-after: avoid-page;
+    page-break-after: avoid;
     border-top: 0;
     padding-top: 0;
   }
@@ -1100,9 +1140,10 @@ select {
   .section-heading h2 {
     border-bottom: 1px solid #111111;
     color: var(--color-accent-strong);
-    font-size: 13pt;
+    font-size: 11.5pt;
     letter-spacing: 0.06em;
-    padding-bottom: 0.04in;
+    margin: 0 0 0.07in;
+    padding-bottom: 0.025in;
     text-transform: uppercase;
   }
 
@@ -1116,25 +1157,26 @@ select {
   }
 
   .timeline-item {
+    break-inside: avoid-page;
     page-break-inside: avoid;
-    margin: 0 0 0.18in !important;
+    margin: 0 0 0.13in !important;
   }
 
   .timeline-item__header {
     display: block;
-    margin-bottom: 0.04in;
+    margin-bottom: 0.025in;
   }
 
   .timeline-item h3 {
     display: inline-block;
-    font-size: 11.5pt;
+    font-size: 10.5pt;
   }
 
   .timeline-item__company {
     display: inline-block;
     margin: 0 0 0 0.08in;
     color: #444444;
-    font-size: 10.5pt;
+    font-size: 9.5pt;
     font-weight: 400;
   }
 
@@ -1145,7 +1187,7 @@ select {
   .timeline-item__date,
   .stack-card__status {
     color: var(--color-accent-strong);
-    font-size: 9pt;
+    font-size: 8pt;
   }
 
   .timeline-item__description,
@@ -1154,18 +1196,24 @@ select {
   .certification-card p,
   .achievement-card p {
     color: #222222;
-    font-size: 9.5pt;
-    line-height: 1.45;
+    font-size: 8.75pt;
+    line-height: 1.35;
   }
 
   .timeline-item__list {
-    margin-top: 0.04in;
+    margin: 0.025in 0 0;
     padding-left: 0.18in;
+  }
+
+  .timeline-item__list li + li {
+    margin-top: 0.015in;
   }
 
   .tag-list {
     display: block;
+    max-width: 100%;
     margin-top: 0.04in;
+    line-height: 1.25;
   }
 
   .tag {
@@ -1175,7 +1223,9 @@ select {
     color: #555555;
     padding: 0;
     margin-right: 0.06in;
-    font-size: 9pt;
+    font-size: 8pt;
+    overflow-wrap: anywhere;
+    white-space: normal !important;
   }
 
   .tag::after {
@@ -1194,9 +1244,9 @@ select {
   .certification-card,
   .achievement-card,
   .article-card {
-    break-inside: avoid;
+    break-inside: avoid-page;
     page-break-inside: avoid;
-    margin-bottom: 0.14in;
+    margin-bottom: 0.1in;
   }
 
   .stack-card > * + *,
@@ -1208,7 +1258,7 @@ select {
   .stack-card h3,
   .certification-card h3,
   .achievement-card h3 {
-    font-size: 10.5pt;
+    font-size: 9.75pt;
   }
 
   #skills-summary,
@@ -1223,17 +1273,23 @@ select {
 
   .link-row a {
     color: var(--color-accent-strong) !important;
-    font-size: 9pt;
+    font-size: 8.25pt;
     text-decoration: underline;
   }
 
   a[href^="http"]::after {
-    content: " (" attr(href) ")";
-    color: #555555;
-    font-size: 85%;
+    content: none;
   }
 
-  .contact-list a[href^="http"]::after {
-    content: none;
+  p,
+  li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  a,
+  p,
+  li {
+    overflow-wrap: break-word;
   }
 }
