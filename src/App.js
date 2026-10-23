@@ -78,6 +78,33 @@ const updateStructuredData = (payload) => {
 };
 
 const THEME_STORAGE_KEY = "portfolio-theme-preference";
+
+// Categorize existing experience data instead of maintaining a second skill list.
+const printSkillCategories = [
+  {
+    label: "Leadership & delivery",
+    skills: ["Leadership", "Scrum", "Communication", "Problem Solving"],
+  },
+  {
+    label: "Frontend engineering",
+    skills: ["JavaScript (ES6+)", "ReactJS", "HTML", "CSS", "Accessibility (a11y)", "UI/UX"],
+  },
+  {
+    label: "Salesforce & cloud",
+    skills: ["Salesforce", "Sales Cloud", "Apex", "LWC", "Aura Components", "Visualforce", "Salesforce Flows", "Firebase"],
+  },
+  {
+    label: "Quality & tooling",
+    skills: ["Jest", "Cypress", "Selenium", "Jenkins", "Git", "Automation Testing", "Test Planning"],
+  },
+];
+
+const experienceSkills = new Set(resume.experience.flatMap(({ skills = [] }) => skills));
+const printSkillGroups = printSkillCategories.map(({ label, skills }) => ({
+  label,
+  skills: skills.filter((skill) => experienceSkills.has(skill)),
+}));
+
 const THEME_META_COLORS = {
   light: "#114c5f",
   dark: "#08111a",
@@ -227,8 +254,22 @@ function App() {
     {
       icon: <LinkedinFilled />,
       label: "LinkedIn",
-      value: resume.contact.linkedin.text,
+      value: (
+        <>
+          <span className="screen-only">{resume.contact.linkedin.text}</span>
+          <span className="print-only">
+            {resume.contact.linkedin.url.replace(/^https?:\/\//, "")}
+          </span>
+        </>
+      ),
       href: resume.contact.linkedin.url,
+    },
+    {
+      icon: <GithubOutlined />,
+      label: "GitHub",
+      value: `github.com/${resume.github_username}`,
+      href: `https://github.com/${resume.github_username}`,
+      printOnly: true,
     },
   ];
   const quickLinks = [
@@ -528,10 +569,15 @@ function App() {
                 alt={`${resume.name} profile portrait`}
               />
               <div>
-                <p className="profile-panel__role">
-                  {primaryRole.title} at {primaryRole.company}
-                </p>
                 <h1>{resume.name}</h1>
+                <p className="profile-panel__role">
+                  <span className="screen-only">
+                    {primaryRole.title} at {primaryRole.company}
+                  </span>
+                  <span className="print-only">
+                    {primaryRole.title} | Software Architecture | Frontend Engineering | Salesforce
+                  </span>
+                </p>
                 <p className="profile-panel__summary">{resume.summary}</p>
               </div>
             </div>
@@ -577,8 +623,12 @@ function App() {
             </div>
             <div className="section-card">
               <ul className="contact-list">
-                {contactItems.map(({ icon, label, value, href }) => (
-                  <li key={label}>
+                {contactItems.map(({ icon, label, value, href, printOnly }) => (
+                  <li
+                    key={label}
+                    className={printOnly ? "print-only" : undefined}
+                    data-contact={label}
+                  >
                     <span className="contact-list__icon" aria-hidden="true">
                       {icon}
                     </span>
@@ -604,11 +654,35 @@ function App() {
             </div>
           </section>
 
+          <section
+            className="print-only print-summary"
+            aria-labelledby="print-summary-heading"
+          >
+            <div className="section-heading">
+              <h2 id="print-summary-heading">Professional Summary</h2>
+            </div>
+            <p>
+              {resume.summary} Technical leadership, software architecture,
+              frontend engineering and Salesforce delivery across financial
+              services, automotive and technology.
+            </p>
+          </section>
+
           <section className="content-section" id="skills-summary">
             <div className="section-heading">
               <p className="section-kicker">Capabilities</p>
-              <h2>Technical Domain</h2>
+              <h2>
+                <span className="screen-only">Technical Domain</span>
+                <span className="print-only">Core Technical Skills</span>
+              </h2>
             </div>
+            <ul className="print-only print-skills">
+              {printSkillGroups.map(({ label, skills }) => (
+                <li key={label}>
+                  <strong>{label}:</strong> {skills.join(", ")}
+                </li>
+              ))}
+            </ul>
             <div className="section-card section-card--chart">
               <RadarStats theme={activeTheme} />
             </div>
@@ -617,8 +691,16 @@ function App() {
           <section className="content-section" id="experience">
             <div className="section-heading">
               <p className="section-kicker">Career Path</p>
-              <h2>Experience</h2>
+              <h2>
+                <span className="screen-only">Experience</span>
+                <span className="print-only">Professional Experience</span>
+              </h2>
             </div>
+            {resume.experience.every(({ company }) => company === primaryRole.company) && (
+              <p className="print-only print-employer">
+                <strong>{primaryRole.company}</strong> | {resume.experience[resume.experience.length - 1].start_date} - {primaryRole.end_date}
+              </p>
+            )}
             <div className="timeline" role="list">
               {resume.experience.map(
                 ({
@@ -647,7 +729,16 @@ function App() {
                     <p className="timeline-item__description">{description}</p>
                     <ul className="timeline-item__list">
                       {responsibilities.map((responsibility, index) => (
-                        <li key={`${company}-${title}-${index}`}>{responsibility}</li>
+                        <li
+                          key={`${company}-${title}-${index}`}
+                          className={
+                            responsibilities.indexOf(responsibility) !== index
+                              ? "print-omit"
+                              : undefined
+                          }
+                        >
+                          {responsibility}
+                        </li>
                       ))}
                     </ul>
                     <div className="tag-list">
@@ -709,6 +800,13 @@ function App() {
                         </div>
                       </div>
                       {details && <p>{details}</p>}
+                      {url && list?.length > 0 && (
+                        <ul className="print-only print-certifications">
+                          {list.map(({ title }) => (
+                            <li key={title}><a href={url}>{title}</a></li>
+                          ))}
+                        </ul>
+                      )}
                       {list && list.length > 0 && (
                         <div className="certification-images">
                           <Image.PreviewGroup>
@@ -759,7 +857,10 @@ function App() {
                   <article className="section-card article-card" key={title}>
                     <ReadOutlined />
                     <a href={url} target="_blank" rel="noopener noreferrer">
-                      {title}
+                      <span className="screen-only">{title}</span>
+                      <span className="print-only">
+                        {title.replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "").trim()}
+                      </span>
                     </a>
                   </article>
                 ))}
