@@ -1,0 +1,132 @@
+[
+  {
+    "theme": "dark",
+    "width": 390,
+    "overflow": false,
+    "projects": {
+      "cards": 12,
+      "gridColumns": "333.333px",
+      "leadDisplay": "flex",
+      "overflows": 0,
+      "width": 357
+    },
+    "differences": []
+  },
+  {
+    "theme": "dark",
+    "width": 768,
+    "overflow": false,
+    "projects": {
+      "cards": 12,
+      "gridColumns": "335.667px 335.667px",
+      "leadDisplay": "grid",
+      "overflows": 0,
+      "width": 719
+    },
+    "differences": []
+  },
+  {
+    "theme": "dark",
+    "width": 1024,
+    "overflow": false,
+    "projects": {
+      "cards": 12,
+      "gridColumns": "273.667px 273.667px",
+      "leadDisplay": "flex",
+      "overflows": 0,
+      "width": 595
+    },
+    "differences": []
+  },
+  {
+    "theme": "dark",
+    "width": 1440,
+    "overflow": false,
+    "projects": {
+      "cards": 12,
+      "gridColumns": "315.771px 315.781px 315.771px",
+      "leadDisplay": "grid",
+      "overflows": 0,
+      "width": 1011
+    },
+    "differences": []
+  },
+  {
+    "theme": "dark",
+    "width": 1920,
+    "overflow": false,
+    "projects": {
+      "cards": 12,
+      "gridColumns": "338.219px 338.219px 338.229px",
+      "leadDisplay": "grid",
+      "overflows": 0,
+      "width": 1079
+    },
+    "differences": []
+  },
+  {
+    "theme": "light",
+    "width": 390,
+    "overflow": false,
+    "projects": {
+      "cards": 12,
+      "gridColumns": "333.333px",
+      "leadDisplay": "flex",
+      "overflows": 0,
+      "width": 357
+    },
+    "differences": []
+  },
+  {
+    "theme": "light",
+    "width": 768,
+    "overflow": false,
+    "projects": {
+      "cards": 12,
+      "gridColumns": "335.667px 335.667px",
+      "leadDisplay": "grid",
+      "overflows": 0,
+      "width": 719
+    },
+    "differences": []
+  },
+  {
+    "theme": "light",
+    "width": 1024,
+    "overflow": false,
+    "projects": {
+      "cards": 12,
+      "gridColumns": "273.667px 273.667px",
+      "leadDisplay": "flex",
+      "overflows": 0,
+      "width": 595
+    },
+    "differences": []
+  },
+  {
+    "theme": "light",
+    "width": 1440,
+    "overflow": false,
+    "projects": {
+      "cards": 12,
+      "gridColumns": "315.771px 315.781px 315.771px",
+      "leadDisplay": "grid",
+      "overflows": 0,
+      "width": 1011
+    },
+    "differences": []
+  },
+  {
+    "theme": "light",
+    "width": 1920,
+    "overflow": false,
+    "projects": {
+      "cards": 12,
+      "gridColumns": "338.219px 338.219px 338.229px",
+      "leadDisplay": "grid",
+      "overflows": 0,
+      "width": 1079
+    },
+    "differences": []
+  }
+]

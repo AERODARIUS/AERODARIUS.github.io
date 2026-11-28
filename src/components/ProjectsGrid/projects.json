@@ -1,0 +1,370 @@
+[
+  {
+    "id": "mystickymap",
+    "name": "Spotheon",
+    "group": "Applications",
+    "category": "Location-based PWA",
+    "summary": "Leave a note in a place. Discover it on a map or through your camera.",
+    "tech": [
+      "React",
+      "TypeScript",
+      "Firebase"
+    ],
+    "url": "https://spotheon.app/",
+    "link": "Explore the app",
+    "overview": "Notes belong to physical locations. Map, proximity and augmented reality views offer three ways to discover them.",
+    "decision": "A service worker caches the app shell. Firestore persistence stores notes on the device and synchronizes them when connectivity returns.",
+    "status": "Public web app",
+    "alt": "Public map of Uruguay with clusters of location-based notes.",
+    "source": "https://github.com/AERODARIUS/mystickymap",
+    "featured": true,
+    "priority": 0,
+    "cover": {
+      "src": "img/projects/mystickymap.webp",
+      "alt": "Public map of Uruguay with clusters of location-based notes.",
+      "width": 1120,
+      "height": 630,
+      "caption": "Application screenshot · Public map of Uruguay with clusters of location-based notes.",
+      "provenance": "https://spotheon.app/"
+    },
+    "screenshots": [
+      {
+        "src": "img/projects/mystickymap-detail.webp",
+        "alt": "Closer public map view around Montevideo.",
+        "width": 1120,
+        "height": 630,
+        "caption": "Application screenshot · Closer public map view around Montevideo.",
+        "provenance": "https://spotheon.app/"
+      }
+    ]
+  },
+  {
+    "id": "anotter-demo",
+    "name": "AnOtter Game",
+    "group": "Applications",
+    "category": "Commerce prototype",
+    "summary": "Explore a board-game storefront built around a fictional catalog and a reproducible checkout flow.",
+    "tech": [
+      "WooCommerce",
+      "WordPress",
+      "Docker"
+    ],
+    "url": "",
+    "link": "",
+    "overview": "The independent demo makes it possible to rehearse a shopping journey using fictional products and orders.",
+    "decision": "Docker isolates the commerce stack. The project documents separate QA fixtures, selective resets and Mercado Pago test-seller configuration.",
+    "status": "Demo · payment acceptance pending",
+    "alt": "AnOtter demo storefront with a fictional Ronda card-game box.",
+    "source": "https://github.com/AERODARIUS/anotter-demo",
+    "featured": true,
+    "priority": 1,
+    "cover": {
+      "src": "img/projects/anotter-demo.webp",
+      "alt": "AnOtter demo storefront with a fictional Ronda card-game box.",
+      "width": 1120,
+      "height": 778,
+      "caption": "Application screenshot · AnOtter demo storefront with a fictional Ronda card-game box.",
+      "provenance": "AnOtter demo / work/m05/browser/chromium-home-1440-top.png"
+    },
+    "screenshots": [
+      {
+        "src": "img/projects/anotter-demo-detail.webp",
+        "alt": "Product page for a fictional AnOtter board game.",
+        "width": 1120,
+        "height": 778,
+        "caption": "Application screenshot · Product page for a fictional AnOtter board game.",
+        "provenance": "AnOtter demo / work/m05/browser/chromium-product-1440-top.png"
+      }
+    ]
+  },
+  {
+    "id": "erp-rpg-api",
+    "name": "ERP-RPG API",
+    "group": "Tools & APIs",
+    "category": "Service architecture",
+    "summary": "Model employee skills as character stats behind a versioned REST API.",
+    "tech": [
+      "Express",
+      "PostgreSQL"
+    ],
+    "url": "",
+    "link": "",
+    "overview": "The API repository describes employee skill data and documents user resources.",
+    "decision": "Clients can address /api/v1/users/ explicitly. Database migrations prepare PostgreSQL for the service.",
+    "status": "Public repository",
+    "alt": "Diagram of a versioned users route connected to a PostgreSQL database.",
+    "source": "https://github.com/AERODARIUS/erp-rpg-api",
+    "featured": false,
+    "priority": 2,
+    "cover": {
+      "src": "img/projects/erp-rpg-api.webp",
+      "alt": "Diagram of a versioned users route connected to a PostgreSQL database.",
+      "width": 840,
+      "height": 472,
+      "caption": "Conceptual illustration · Diagram of a versioned users route connected to a PostgreSQL database.",
+      "provenance": "https://github.com/AERODARIUS/erp-rpg-api — original explanatory artwork"
+    },
+    "screenshots": []
+  },
+  {
+    "id": "erp-rpg",
+    "name": "ERP-RPG",
+    "group": "Applications",
+    "category": "Skills management",
+    "summary": "Explore team capabilities through a leaderboard inspired by role-playing games.",
+    "tech": [
+      "React",
+      "JavaScript"
+    ],
+    "url": "https://erp-rpg.web.app/leaderboard",
+    "link": "Open leaderboard",
+    "overview": "The proof of concept presents skills alongside job roles in a sortable, paginated leaderboard.",
+    "decision": "Its companion API has a separate repository. The public leaderboard contains demonstration records.",
+    "status": "Proof of concept",
+    "alt": "Excerpt from the leaderboard showing job roles, tenure and skill tags.",
+    "source": "https://github.com/AERODARIUS/erp-rpg",
+    "featured": false,
+    "priority": 3,
+    "cover": {
+      "src": "img/projects/erp-rpg.webp",
+      "alt": "Excerpt from the leaderboard showing job roles, tenure and skill tags.",
+      "width": 630,
+      "height": 270,
+      "caption": "Application screenshot · Excerpt from the leaderboard showing job roles, tenure and skill tags.",
+      "provenance": "https://erp-rpg.web.app/leaderboard"
+    },
+    "screenshots": []
+  },
+  {
+    "id": "XLStoXML",
+    "name": "XLS to XML",
+    "group": "Tools & APIs",
+    "category": "Desktop utility",
+    "summary": "Translate spreadsheets and XML using configurable mapping rules.",
+    "tech": [
+      "Java",
+      "XLSX",
+      "XML"
+    ],
+    "url": "https://sourceforge.net/projects/xlstoxml/",
+    "link": "Project website",
+    "overview": "Convert one file or a batch and customize how sheets map to XML tags.",
+    "decision": "The desktop utility supports tag renaming, saves the working configuration and exposes conversion messages in a log panel.",
+    "status": "Published utility",
+    "alt": "Illustration of spreadsheet cells mapped to nested XML elements.",
+    "source": "https://github.com/AERODARIUS/XLStoXML",
+    "featured": false,
+    "priority": 4,
+    "cover": {
+      "src": "img/projects/XLStoXML.webp",
+      "alt": "Illustration of spreadsheet cells mapped to nested XML elements.",
+      "width": 840,
+      "height": 472,
+      "caption": "Conceptual illustration · Illustration of spreadsheet cells mapped to nested XML elements.",
+      "provenance": "https://github.com/AERODARIUS/XLStoXML — original explanatory artwork"
+    },
+    "screenshots": []
+  },
+  {
+    "id": "machinelearning",
+    "name": "Machine Learning Notebooks",
+    "group": "Studies",
+    "category": "University coursework",
+    "summary": "Explore university assignments on machine learning algorithms in notebook form.",
+    "tech": [
+      "Jupyter",
+      "scikit-learn"
+    ],
+    "url": "",
+    "link": "",
+    "overview": "The repository collects machine learning coursework and links four assignment briefs.",
+    "decision": "The repository separates learning algorithms, natural language processing and neural networks for language processing into distinct folders.",
+    "status": "Coursework",
+    "alt": "Illustrated scatter plot separating two groups of sample points.",
+    "source": "https://github.com/AERODARIUS/machinelearning",
+    "featured": false,
+    "priority": 5,
+    "cover": {
+      "src": "img/projects/machinelearning.webp",
+      "alt": "Illustrated scatter plot separating two groups of sample points.",
+      "width": 840,
+      "height": 472,
+      "caption": "Conceptual illustration · Illustrated scatter plot separating two groups of sample points.",
+      "provenance": "https://github.com/AERODARIUS/machinelearning — original explanatory artwork"
+    },
+    "screenshots": []
+  },
+  {
+    "id": "AERODARIUS.github.io",
+    "name": "Portfolio Résumé",
+    "group": "Applications",
+    "category": "Professional portfolio",
+    "summary": "Read the interactive résumé or print a dedicated A4 edition from the same content.",
+    "tech": [
+      "React",
+      "Sass",
+      "JavaScript"
+    ],
+    "url": "https://aerodarius.github.io/",
+    "link": "Open portfolio",
+    "overview": "The web portfolio and print résumé share a structured source of career information.",
+    "decision": "Print-specific rendering uses resume.json and a dedicated stylesheet for A4 output.",
+    "status": "Public website",
+    "alt": "Excerpt of the portfolio’s dark-theme professional overview.",
+    "source": "https://github.com/AERODARIUS/AERODARIUS.github.io",
+    "featured": false,
+    "priority": 6,
+    "cover": {
+      "src": "img/projects/AERODARIUS.github.io.webp",
+      "alt": "Excerpt of the portfolio’s dark-theme professional overview.",
+      "width": 440,
+      "height": 415,
+      "caption": "Application screenshot · Excerpt of the portfolio’s dark-theme professional overview.",
+      "provenance": "https://aerodarius.github.io/"
+    },
+    "screenshots": []
+  },
+  {
+    "id": "TradingViewScripts",
+    "name": "TradingView Indicators",
+    "group": "Tools & APIs",
+    "category": "Chart scripting",
+    "summary": "Inspect a Pine Script indicator for relative strength index divergence.",
+    "tech": [
+      "Pine Script v5"
+    ],
+    "url": "",
+    "link": "",
+    "overview": "The script exposes RSI length, pivot lookback and trend moving-average length as inputs.",
+    "decision": "The indicator is configured as an overlay on the TradingView chart.",
+    "status": "Public scripts",
+    "alt": "Conceptual price and oscillator traces with two highlighted pivots.",
+    "source": "https://github.com/AERODARIUS/TradingViewScripts",
+    "featured": false,
+    "priority": 7,
+    "cover": {
+      "src": "img/projects/TradingViewScripts.webp",
+      "alt": "Conceptual price and oscillator traces with two highlighted pivots.",
+      "width": 840,
+      "height": 472,
+      "caption": "Conceptual illustration · Conceptual price and oscillator traces with two highlighted pivots.",
+      "provenance": "https://github.com/AERODARIUS/TradingViewScripts — original explanatory artwork"
+    },
+    "screenshots": []
+  },
+  {
+    "id": "psy-admin",
+    "name": "Psy Admin",
+    "group": "Applications",
+    "category": "Practice administration",
+    "summary": "A React application for psychologists with a Google sign-in entry point.",
+    "tech": [
+      "React",
+      "JavaScript",
+      "Ant Design"
+    ],
+    "url": "https://psy-admin.web.app/",
+    "link": "Sign-in page",
+    "overview": "The public entry screen offers Google sign-in. The repository describes the intended audience as psychologists.",
+    "decision": "The README documents a Create React App build. Authenticated workflows were outside this review.",
+    "status": "Sign-in required",
+    "alt": "Public Psy Admin sign-in screen.",
+    "source": "https://github.com/AERODARIUS/psy-admin",
+    "featured": false,
+    "priority": 8,
+    "cover": {
+      "src": "img/projects/psy-admin.webp",
+      "alt": "Public Psy Admin sign-in screen.",
+      "width": 1120,
+      "height": 630,
+      "caption": "Application screenshot · Public Psy Admin sign-in screen.",
+      "provenance": "https://psy-admin.web.app/login"
+    },
+    "screenshots": []
+  },
+  {
+    "id": "evaca",
+    "name": "eVaca Alerts",
+    "group": "Tools & APIs",
+    "category": "Price alert service",
+    "summary": "Set one-time price alerts for eToro instruments and receive an email when a threshold is crossed.",
+    "tech": [
+      "React",
+      "Firestore",
+      "Cloud Functions"
+    ],
+    "url": "",
+    "link": "",
+    "overview": "A signed-in user selects an instrument, sets an upper or lower threshold and manages alerts in a React frontend.",
+    "decision": "Scheduled Firebase Functions check prices through eToro and record notifications. Provider credentials stay in the backend.",
+    "status": "Public repository",
+    "alt": "Conceptual branching paths representing one scheduled check evaluating multiple price alerts.",
+    "source": "https://github.com/AERODARIUS/evaca",
+    "featured": false,
+    "priority": 9,
+    "cover": {
+      "src": "img/projects/evaca.webp",
+      "alt": "Conceptual branching paths representing one scheduled check evaluating multiple price alerts.",
+      "width": 840,
+      "height": 472,
+      "caption": "Conceptual illustration · Conceptual branching paths representing one scheduled check evaluating multiple price alerts.",
+      "provenance": "https://github.com/AERODARIUS/evaca — original explanatory artwork"
+    },
+    "screenshots": []
+  },
+  {
+    "id": "task-prioritizer-bot",
+    "name": "Task Prioritizer Bot",
+    "group": "Tools & APIs",
+    "category": "Task selection",
+    "summary": "An outline for a bot that chooses the next task.",
+    "tech": [],
+    "url": "",
+    "link": "",
+    "overview": "The public repository describes task selection in its README. Its published tree contains a README and ignore file.",
+    "decision": "",
+    "status": "Project outline",
+    "alt": "Illustration of several task slips narrowing to a single selected task.",
+    "source": "https://github.com/AERODARIUS/task-prioritizer-bot",
+    "featured": false,
+    "priority": 10,
+    "cover": {
+      "src": "img/projects/task-prioritizer-bot.webp",
+      "alt": "Illustration of several task slips narrowing to a single selected task.",
+      "width": 840,
+      "height": 472,
+      "caption": "Conceptual illustration · Illustration of several task slips narrowing to a single selected task.",
+      "provenance": "https://github.com/AERODARIUS/task-prioritizer-bot — original explanatory artwork"
+    },
+    "screenshots": []
+  },
+  {
+    "id": "ror-training",
+    "name": "Ruby & Rails Exercises",
+    "group": "Studies",
+    "category": "Language practice",
+    "summary": "Browse exercises in Ruby and Ruby on Rails.",
+    "tech": [
+      "Ruby",
+      "Rails"
+    ],
+    "url": "",
+    "link": "",
+    "overview": "This repository collects exercises in the Ruby language and Rails framework.",
+    "decision": "The repository separates Ruby exercises from a blog project and an API project.",
+    "status": "Training exercises",
+    "alt": "Illustration of a faceted ruby surrounded by paired code brackets.",
+    "source": "https://github.com/AERODARIUS/ror-training",
+    "featured": false,
+    "priority": 11,
+    "cover": {
+      "src": "img/projects/ror-training.webp",
+      "alt": "Illustration of a faceted ruby surrounded by paired code brackets.",
+      "width": 840,
+      "height": 472,
+      "caption": "Conceptual illustration · Illustration of a faceted ruby surrounded by paired code brackets.",
+      "provenance": "https://github.com/AERODARIUS/ror-training — original explanatory artwork"
+    },
+    "screenshots": []
+  }
+]

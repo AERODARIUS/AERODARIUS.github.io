@@ -1,0 +1,181 @@
+{
+  "details": [
+    {
+      "test": "Spotheon next",
+      "caption": "2 of 2 · Application screenshot · Closer public map view around Montevideo."
+    },
+    {
+      "test": "Spotheon previous",
+      "caption": "1 of 2 · Application screenshot · Public map of Uruguay with clusters of location-based notes."
+    },
+    {
+      "test": "Escape and focus return",
+      "result": {
+        "dialog": false,
+        "focus": "Project details for Spotheon"
+      }
+    },
+    {
+      "test": "keyboard detail Spotheon",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": true,
+        "open": true,
+        "overflow": false,
+        "title": "Spotheon"
+      }
+    },
+    {
+      "test": "keyboard detail AnOtter Game",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": true,
+        "open": true,
+        "overflow": false,
+        "title": "AnOtter Game"
+      }
+    },
+    {
+      "test": "AnOtter next",
+      "caption": "2 of 2 · Application screenshot · Product page for a fictional AnOtter board game."
+    },
+    {
+      "test": "keyboard detail ERP-RPG API",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": false,
+        "open": true,
+        "overflow": false,
+        "title": "ERP-RPG API"
+      }
+    },
+    {
+      "test": "keyboard detail ERP-RPG",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": false,
+        "open": true,
+        "overflow": false,
+        "title": "ERP-RPG"
+      }
+    },
+    {
+      "test": "keyboard detail XLS to XML",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": false,
+        "open": true,
+        "overflow": false,
+        "title": "XLS to XML"
+      }
+    },
+    {
+      "test": "keyboard detail Machine Learning Notebooks",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": false,
+        "open": true,
+        "overflow": false,
+        "title": "Machine Learning Notebooks"
+      }
+    },
+    {
+      "test": "keyboard detail Portfolio Résumé",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": false,
+        "open": true,
+        "overflow": false,
+        "title": "Portfolio Résumé"
+      }
+    },
+    {
+      "test": "keyboard detail TradingView Indicators",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": false,
+        "open": true,
+        "overflow": false,
+        "title": "TradingView Indicators"
+      }
+    },
+    {
+      "test": "keyboard detail Psy Admin",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": false,
+        "open": true,
+        "overflow": false,
+        "title": "Psy Admin"
+      }
+    },
+    {
+      "test": "keyboard detail eVaca Alerts",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": false,
+        "open": true,
+        "overflow": false,
+        "title": "eVaca Alerts"
+      }
+    },
+    {
+      "test": "keyboard detail Task Prioritizer Bot",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": false,
+        "open": true,
+        "overflow": false,
+        "title": "Task Prioritizer Bot"
+      }
+    },
+    {
+      "test": "keyboard detail Ruby & Rails Exercises",
+      "result": {
+        "focus": "project-detail-title",
+        "gallery": false,
+        "open": true,
+        "overflow": false,
+        "title": "Ruby & Rails Exercises"
+      }
+    },
+    {
+      "test": "native focus containment",
+      "forwardStart": "Close Spotheon details",
+      "backward": {
+        "inside": true,
+        "label": null
+      },
+      "wrap": {
+        "inside": false,
+        "label": null
+      }
+    }
+  ],
+  "filters": [
+    {
+      "group": "Applications",
+      "status": "3 projects in Applications",
+      "features": 2,
+      "cards": 3
+    },
+    {
+      "group": "Tools & APIs",
+      "status": "5 projects in Tools & APIs",
+      "features": 2,
+      "cards": 5
+    },
+    {
+      "group": "Studies",
+      "status": "2 projects in Studies",
+      "features": 2,
+      "cards": 2
+    },
+    {
+      "group": "All",
+      "status": "10 projects in the collection",
+      "features": 2,
+      "cards": 10
+    }
+  ]
+}

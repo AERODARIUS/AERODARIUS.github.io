@@ -1,0 +1,32 @@
+[
+  {
+    "controls": [],
+    "lead": "flex",
+    "overflow": true,
+    "width": 320
+  },
+  {
+    "controls": [],
+    "lead": "flex",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "controls": [],
+    "lead": "grid",
+    "overflow": false,
+    "width": 979
+  },
+  {
+    "controls": [],
+    "lead": "flex",
+    "overflow": false,
+    "width": 980
+  },
+  {
+    "controls": [],
+    "lead": "grid",
+    "overflow": false,
+    "width": 1280
+  }
+]

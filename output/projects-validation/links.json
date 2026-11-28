@@ -1,0 +1,87 @@
+[
+  {
+    "url": "https://github.com/AERODARIUS/mystickymap",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/mystickymap"
+  },
+  {
+    "url": "https://spotheon.app/",
+    "status": 200,
+    "destination": "https://spotheon.app/"
+  },
+  {
+    "url": "https://github.com/AERODARIUS/anotter-demo",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/anotter-demo"
+  },
+  {
+    "url": "https://github.com/AERODARIUS/erp-rpg-api",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/erp-rpg-api"
+  },
+  {
+    "url": "https://github.com/AERODARIUS/erp-rpg",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/erp-rpg"
+  },
+  {
+    "url": "https://erp-rpg.web.app/leaderboard",
+    "status": 200,
+    "destination": "https://erp-rpg.web.app/leaderboard"
+  },
+  {
+    "url": "https://github.com/AERODARIUS/XLStoXML",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/XLStoXML"
+  },
+  {
+    "url": "https://sourceforge.net/projects/xlstoxml/",
+    "status": 200,
+    "destination": "https://sourceforge.net/projects/xlstoxml/"
+  },
+  {
+    "url": "https://github.com/AERODARIUS/machinelearning",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/machinelearning"
+  },
+  {
+    "url": "https://github.com/AERODARIUS/AERODARIUS.github.io",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/AERODARIUS.github.io"
+  },
+  {
+    "url": "https://aerodarius.github.io/",
+    "status": 200,
+    "destination": "https://aerodarius.github.io/"
+  },
+  {
+    "url": "https://github.com/AERODARIUS/TradingViewScripts",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/TradingViewScripts"
+  },
+  {
+    "url": "https://github.com/AERODARIUS/psy-admin",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/psy-admin"
+  },
+  {
+    "url": "https://psy-admin.web.app/",
+    "status": 200,
+    "destination": "https://psy-admin.web.app/"
+  },
+  {
+    "url": "https://github.com/AERODARIUS/evaca",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/evaca"
+  },
+  {
+    "url": "https://github.com/AERODARIUS/task-prioritizer-bot",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/task-prioritizer-bot"
+  },
+  {
+    "url": "https://github.com/AERODARIUS/ror-training",
+    "status": 200,
+    "destination": "https://github.com/AERODARIUS/ror-training"
+  }
+]

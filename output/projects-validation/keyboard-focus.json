@@ -1,0 +1,50 @@
+{
+  "steps": [
+    {
+      "inside": true,
+      "name": "Close Spotheon details",
+      "tag": "BUTTON"
+    },
+    {
+      "inside": true,
+      "name": "Previous screenshot",
+      "tag": "BUTTON"
+    },
+    {
+      "inside": true,
+      "name": "Next screenshot",
+      "tag": "BUTTON"
+    },
+    {
+      "inside": true,
+      "name": "Explore the app — Spotheon",
+      "tag": "A"
+    },
+    {
+      "inside": true,
+      "name": "Source for Spotheon",
+      "tag": "A"
+    },
+    {
+      "inside": false,
+      "name": null,
+      "tag": "BODY"
+    },
+    {
+      "inside": true,
+      "name": null,
+      "tag": "DIALOG"
+    },
+    {
+      "inside": true,
+      "name": "Close Spotheon details",
+      "tag": "BUTTON"
+    },
+    {
+      "inside": true,
+      "name": "Previous screenshot",
+      "tag": "BUTTON"
+    }
+  ],
+  "notes": "Native Tab traversal visits the browser chrome between cycles; no background page control receives focus. Escape restores the project details trigger."
+}

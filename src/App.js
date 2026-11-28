@@ -839,7 +839,7 @@ function App() {
           <section className="content-section" id="projects">
             <div className="section-heading">
               <p className="section-kicker">Code in Public</p>
-              <h2>Side Projects</h2>
+              <h2>Portfolio</h2>
             </div>
             <div className="section-card section-card--projects">
               <ProjectsGrid username={resume.github_username} />
