@@ -306,7 +306,6 @@ function App() {
       detail: resume.contact.email,
     },
   ];
-  const featuredSkills = experienceKeywords.slice(0, 9);
 
   useEffect(() => {
     const mediaQuery = window.matchMedia?.("(prefers-color-scheme: dark)");
