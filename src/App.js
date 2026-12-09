@@ -23,6 +23,9 @@ import resume from "./resume.json";
 import ProjectsGrid from "./components/ProjectsGrid";
 import RadarStats from "./components/RadarStats";
 
+const expertiseSectionId = "skills-summary";
+const expertiseTitle = "Roles & Expertise";
+
 const resolveAssetPath = (assetPath = "") => {
   if (!assetPath) {
     return "";
@@ -217,7 +220,7 @@ function App() {
 
   const sectionLinks = [
     { id: "contact", label: "Contact" },
-    { id: "skills-summary", label: "Skills" },
+    { id: expertiseSectionId, label: expertiseTitle },
     { id: "experience", label: "Experience" },
     { id: "education", label: "Education" },
     { id: "certifications", label: "Certifications" },
@@ -361,6 +364,11 @@ function App() {
     };
 
     updateStickyHeaderHeight();
+
+    // On a direct visit, the fragment target may render after the browser looks for it.
+    if (window.location.hash === `#${expertiseSectionId}`) {
+      document.getElementById(expertiseSectionId)?.scrollIntoView({ behavior: "instant" });
+    }
 
     const resizeObserver =
       typeof ResizeObserver !== "undefined"
@@ -667,11 +675,15 @@ function App() {
             </p>
           </section>
 
-          <section className="content-section" id="skills-summary">
+          <section
+            className="content-section"
+            id={expertiseSectionId}
+            aria-labelledby="expertise-heading"
+          >
             <div className="section-heading">
               <p className="section-kicker">Capabilities</p>
-              <h2>
-                <span className="screen-only">Technical Domain</span>
+              <h2 id="expertise-heading">
+                <span className="screen-only">{expertiseTitle}</span>
                 <span className="print-only">Core Technical Skills</span>
               </h2>
             </div>

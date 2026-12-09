@@ -74,6 +74,20 @@ test("renders the portfolio header and experience section", () => {
   ).toBeInTheDocument();
 });
 
+test("labels the expertise section and preserves its navigation anchor", () => {
+  mockMatchMedia(false);
+  render(<App />);
+
+  expect(screen.getByRole("region", { name: /Roles & Expertise/ })).toHaveAttribute(
+    "id",
+    "skills-summary",
+  );
+  expect(screen.getByRole("link", { name: "Roles & Expertise" })).toHaveAttribute(
+    "href",
+    "#skills-summary",
+  );
+});
+
 test("follows the system theme when there is no stored preference", () => {
   const mediaQuery = mockMatchMedia(true);
   render(<App />);
