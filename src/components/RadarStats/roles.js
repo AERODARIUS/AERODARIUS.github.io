@@ -5,7 +5,7 @@ const roles = [
     chartLabel: "Frontend",
     score: 95,
     description:
-      "React, Vue.js, JavaScript, TypeScript, accessibility (a11y), responsive design, state management, component architecture, design systems, performance optimization and frontend testing.",
+      "React, JavaScript, TypeScript, accessibility (a11y), responsive design, state management, component architecture, design systems, performance optimization and frontend testing.",
   },
   {
     id: "full-stack-engineering",
